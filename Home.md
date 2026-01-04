@@ -4,9 +4,9 @@ Welcome to the WRDLNKDN Agreements Wiki! This page provides guidance and referen
 
 ## Key Resources
 
-- [Contributor Agreement](https://github.com/WRDLNKDN/WRDLNKDN-Agreements/blob/master/contributor-agreement.md): The authoritative agreement for all contributors.
-- [Expense Reimbursement Policy](https://github.com/WRDLNKDN/WRDLNKDN-Agreements/blob/master/reimbursement-policy.md): Rules and process for expense reimbursement.
-- [Templates](https://github.com/WRDLNKDN/WRDLNKDN-Agreements/tree/master/templates): Downloadable DOCX templates for signing or reference.
+- [Contributor Agreement](https://github.com/WRDLNKDN/Agreements/blob/main/contributor-agreement.md): The authoritative agreement for all contributors.
+- [Expense Reimbursement Policy](https://github.com/WRDLNKDN/Agreements/blob/main/reimbursement-policy.md): Rules and process for expense reimbursement.
+- [Templates](https://github.com/WRDLNKDN/Agreements/tree/main/templates): Downloadable DOCX templates for signing or reference.
 
 ## Related Project Resources
 
