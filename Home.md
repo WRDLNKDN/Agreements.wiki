@@ -1,23 +1,22 @@
 # WRDLNKDN Agreements Wiki
 
-Welcome to the WRDLNKDN Agreements Wiki! This page provides guidance and references for contributors, maintainers, and anyone interested in the governance and policies of the WRDLNKDN project.
+This wiki is a pointer to the official contributor and policy documentation for WRDLNKDN.
 
-## Key Resources
+## Start Here
 
-- [Contributor Agreement](https://github.com/WRDLNKDN/Agreements/blob/main/contributor-agreement.md): The authoritative agreement for all contributors.
-- [Expense Reimbursement Policy](https://github.com/WRDLNKDN/Agreements/blob/main/reimbursement-policy.md): Rules and process for expense reimbursement.
-- [Templates](https://github.com/WRDLNKDN/Agreements/tree/main/templates): Downloadable DOCX templates for signing or reference.
+- [Contributor Agreement](https://github.com/WRDLNKDN/Agreements/blob/master/contributor-agreement.md): The authoritative agreement for all contributors.
+- [Expense Reimbursement Policy](https://github.com/WRDLNKDN/Agreements/blob/master/reimbursement-policy.md): Rules and process for expense reimbursement.
+- [Contributor Onboarding](https://github.com/WRDLNKDN/WebDev/wiki/Contributor-Onboarding) — How to get involved, expectations, and boundaries
+- [Expense Reimbursement](https://github.com/WRDLNKDN/WebDev/wiki/Reimbursement-Request) — How to request reimbursement for approved expenses
+- [Structure and Governance](https://github.com/WRDLNKDN/WebDev/wiki/Structure-and-Governance) — How WRDLNKDN is structured and governed
 
-## Related Project Resources
+## Templates
 
-- **WebDev Repository Wiki:** For technical onboarding, project structure, and development guidelines, see the [WebDev Wiki](https://github.com/WRDLNKDN/WebDev/wiki).
-- **WebDev README:** For a high-level overview of the platform, see the [WebDev README](https://github.com/WRDLNKDN/WebDev/blob/main/README.md).
+- [Downloadable Templates (DOCX)](https://github.com/WRDLNKDN/Agreements/tree/master/templates)
 
-## How to Use This Wiki
+## For All Other Information
 
-- Refer to the documents above for authoritative agreements and policies.
-- Use the WebDev Wiki for technical and operational documentation.
-- If you have questions or need to propose changes, open an issue or pull request in the appropriate repository.
+- Visit the [WeirdLinkedIn WebDev Wiki](https://github.com/WRDLNKDN/WebDev/wiki) for all contributor, policy, and project documentation.
 
 ---
 
