@@ -12,8 +12,7 @@ This page is the authoritative version of the **WRDLNKDN Contributor Agreement**
 This agreement is published as a wiki page in the WRDLNKDN Agreements repository.
 No separate document, template, or downloadable file is required.
 
-To accept this agreement, contributors must copy the full text of this page and
-explicitly agree by email as described below.
+Acceptance of this agreement is recorded by email as described below.
 
 In the event of any conflict, this page controls.
 
@@ -101,8 +100,8 @@ Reimbursement:
 - Is **not compensation**  
 - Requires documentation and prior approval  
 
-Eligibility and process are governed by the **WRDLNKDN Expense Reimbursement
-Policy**, which is incorporated by reference.
+Eligibility, process, and recordkeeping are governed by the
+**WRDLNKDN Expense Reimbursement Policy**, which is incorporated by reference.
 
 ---
 
@@ -119,7 +118,7 @@ Unless otherwise agreed in writing:
   worldwide license to use, modify, display, distribute, and maintain their
   contributions in furtherance of the project.
 
-This agreement does **not** require assignment of intellectual property to the
+This Agreement does **not** require assignment of intellectual property to the
 Operator.
 
 ---
@@ -164,8 +163,8 @@ LLC** is organized.
 
 ## How to Accept This Agreement
 
-If you are required to accept this agreement (for example, to become an ongoing
-contributor or to incur reimbursable expenses), follow these steps:
+If you are required to accept this Agreement (for example, to become an ongoing
+Contributor or to incur reimbursable expenses), follow these steps:
 
 1. Copy the **entire text** of this Contributor Agreement.
 2. Paste it into an email.
@@ -180,15 +179,15 @@ contributor or to incur reimbursable expenses), follow these steps:
 
    **wrdlnkdn@gmail.com**
 
-Receipt will be acknowledged by the operator. Eligibility for reimbursable
+Receipt will be acknowledged by the Operator. Eligibility for reimbursable
 activity or ongoing responsibilities begins only after confirmation.
 
 ---
 
 ## Entire Agreement
 
-This document reflects the full agreement governing voluntary contribution to
-WRDLNKDN as of the version date listed above.
+This document reflects the complete agreement governing voluntary contribution
+to WRDLNKDN as of the version date listed above.
 
-Acceptance records are maintained privately by the operator and are not stored
+Acceptance records are maintained privately by the Operator and are not stored
 in GitHub.
