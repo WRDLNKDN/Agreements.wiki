@@ -1,23 +1,38 @@
 # WRDLNKDN Agreements Wiki
 
-This wiki is a pointer to the official contributor and policy documentation for WRDLNKDN.
+This wiki contains the **authoritative agreements and policies** that govern
+participation in the WRDLNKDN community.
 
-## Start Here
+All documents published here define the official terms, expectations, and
+boundaries for contributors and operators.
 
-- [Contributor Agreement](https://github.com/WRDLNKDN/Agreements/blob/master/contributor-agreement.md): The authoritative agreement for all contributors.
-- [Expense Reimbursement Policy](https://github.com/WRDLNKDN/Agreements/blob/master/reimbursement-policy.md): Rules and process for expense reimbursement.
-- [Contributor Onboarding](https://github.com/WRDLNKDN/WebDev/wiki/Contributor-Onboarding) — How to get involved, expectations, and boundaries
-- [Expense Reimbursement](https://github.com/WRDLNKDN/WebDev/wiki/Reimbursement-Request) — How to request reimbursement for approved expenses
-- [Structure and Governance](https://github.com/WRDLNKDN/WebDev/wiki/Structure-and-Governance) — How WRDLNKDN is structured and governed
-
-## Templates
-
-- [Downloadable Templates (DOCX)](https://github.com/WRDLNKDN/Agreements/tree/master/templates)
-
-## For All Other Information
-
-- Visit the [WeirdLinkedIn WebDev Wiki](https://github.com/WRDLNKDN/WebDev/wiki) for all contributor, policy, and project documentation.
+This wiki is the **single source of truth** for WRDLNKDN agreements.
 
 ---
 
-For more information, contact the project maintainers or email wrdlnkdn@gmail.com.
+## Purpose
+
+WRDLNKDN operates as a community-driven project under **Drake Svc LLC**, doing
+business as **WRDLNKDN**.
+
+This repository exists to:
+
+- Centralize binding contributor agreements and policies
+- Maintain a clear source of truth independent of implementation repositories
+- Avoid duplication, drift, and ambiguity across documentation
+- Provide transparency into how participation is governed
+
+Agreements are maintained as **wiki pages**, not downloadable templates or
+duplicate Markdown files.
+
+---
+
+## What Lives Here
+
+The following pages are **authoritative**:
+
+- **Contributor Agreement**  
+  The binding agreement governing voluntary contribution to WRDLNKDN.
+
+- **Expense Reimbursement Policy**  
+  Rules and requirements fo
