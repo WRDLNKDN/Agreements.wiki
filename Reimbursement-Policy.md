@@ -1,142 +1,101 @@
-# WRDLNKDN Expense Reimbursement Policy
+# WRDLNKDN Agreements Wiki
 
-Version: 1.2  
-Last updated: 2026-01-04  
+This wiki contains the **authoritative agreements and policies** that govern
+participation in the WRDLNKDN community.
 
----
+All documents published here define the official terms, expectations, and
+boundaries for contributors and operators.
 
-## Source of Truth
-
-This page is the authoritative version of the **WRDLNKDN Expense Reimbursement Policy**.
-
-This policy is published as a wiki page in the WRDLNKDN Agreements repository.
-No separate documents, templates, or files are authoritative.
-
-In the event of any conflict, this page controls.
+This wiki is the **single source of truth** for WRDLNKDN agreements.
 
 ---
 
 ## Purpose
 
-WRDLNKDN operates at or near cost and is supported by voluntary Contributors.
+WRDLNKDN operates as a community-driven project under **Drake Svc LLC**, doing
+business as **WRDLNKDN**.
 
-This policy defines when and how Contributors may be reimbursed for legitimate
-out-of-pocket expenses incurred on behalf of WRDLNKDN.
+This repository exists to:
 
-Reimbursements are intended to qualify as **accountable plan reimbursements** and
-are not compensation.
+- Centralize binding contributor agreements and policies
+- Maintain a clear source of truth independent of implementation repositories
+- Avoid duplication, drift, and ambiguity across documentation
+- Provide transparency into how participation is governed
 
----
-
-## DBA and Payment Source
-
-WRDLNKDN operates as a **doing business as (DBA)** name of **Drake Svc LLC**.
-
-WRDLNKDN is not a separate legal entity and does not maintain its own bank account.
-
-All approved reimbursements are issued by **Drake Svc LLC** from its business
-account.
+Agreements are maintained as **wiki pages**, not downloadable templates or
+duplicate Markdown files.
 
 ---
 
-## Eligibility
+## Authoritative Agreements and Policies
 
-Only Contributors with an accepted **WRDLNKDN Contributor Agreement** on file may
-submit reimbursement requests.
+The following pages are **authoritative** and apply wherever WRDLNKDN work
+occurs, regardless of repository, tooling, or platform:
 
-Reimbursement eligibility begins only after acceptance of the Contributor
-Agreement has been acknowledged by the Operator.
+- **Contributor Agreement**  
+  https://github.com/WRDLNKDN/Agreements/wiki/Contributor-Agreement  
+  Governs voluntary contribution, roles, authority, intellectual property,
+  confidentiality, and acceptance requirements.
 
----
+- **Expense Reimbursement Policy**  
+  https://github.com/WRDLNKDN/Agreements/wiki/Reimbursement-Policy  
+  Defines eligibility, documentation, approval, and payment rules for
+  reimbursable expenses incurred on behalf of WRDLNKDN.
 
-## Reimbursable Expenses
-
-Expenses must be:
-
-- Directly related to WRDLNKDN activities  
-- Ordinary and necessary  
-- Personally paid by the Contributor  
-- Supported by receipts or documentation  
-
-Examples of reimbursable expenses may include:
-
-- Software or platform tools  
-- Event or meeting-related costs  
-- Hosting, domain, or technical services  
-- Supplies purchased for community use  
+Additional agreements or policies may be added here over time.
 
 ---
 
-## Non-Reimbursable Expenses
+## Source of Truth Model
 
-The following are not reimbursable:
+- The **Agreements wiki** is authoritative.
+- Other repositories may **link to** these documents for context.
+- No other wiki, README, or file overrides the content published here.
+- Signed acknowledgements and records are maintained privately by the operator
+  and are not stored in GitHub.
 
-- Time, labor, or services  
-- Stipends or flat payments  
-- Profit sharing or compensation of any kind  
-- Personal or unrelated expenses  
-- Estimated, rounded, or undocumented costs  
-- Expenses incurred without authorization when authorization was required  
-
-Reimbursements will not exceed the actual amount paid.
+If a conflict exists between documents, the version published in this wiki
+controls.
 
 ---
 
-## Submission and Records
+## Visibility and Access
 
-Reimbursement requests must be submitted by email to:
+This repository and wiki are **publicly readable** to support transparency.
 
-**wrdlnkdn@gmail.com**
+Public visibility:
+- Does not grant contribution rights
+- Does not imply acceptance of any agreement
+- Does not create obligations
 
-Requests must include:
-
-- Contributor name  
-- Date of expense  
-- Description of WRDLNKDN-related purpose  
-- Total amount  
-- Receipts or proof of payment  
-
-### System of Record
-
-Receipts and reimbursement records are stored in the WRDLNKDN Google Drive.
-
-The Google Drive is the **system of record** for reimbursement documentation.
-Contributors do not need to upload receipts directly unless instructed to do so.
-
-Requests should be submitted within **60 days** of the expense date.
+Acceptance of agreements occurs **explicitly** and is recorded outside GitHub,
+as described in each agreement.
 
 ---
 
-## Review and Approval
+## Relationship to WebDev Documentation
 
-All reimbursement requests:
+The **WRDLNKDN WebDev Wiki** documents project context, collaboration practices,
+and operational workflows.
 
-- Are reviewed by the Operator  
-- Are subject to available funds  
-- Are approved at the Operator’s discretion  
+It may reference agreements hosted here, but it is **not** authoritative for
+legal or policy terms.
 
-Submission of a request does not guarantee reimbursement.
+For project documentation and collaboration guidance, see:
 
----
-
-## Tax Treatment
-
-Properly documented reimbursements are intended to:
-
-- Not be treated as income  
-- Not require issuance of a W-2 or 1099  
-
-Contributors are responsible for their own tax reporting outside of reimbursed
-expenses.
+https://github.com/WRDLNKDN/WebDev/wiki
 
 ---
 
-## Policy Changes
+## Questions or Clarification
 
-This policy may be updated over time.
+If you have questions about agreements, eligibility, or applicability:
 
-The version listed at the top of this page reflects the current authoritative
-policy.
+- Ask in the WRDLNKDN Discord
+- Or email: **wrdlnkdn@gmail.com**
 
-Reimbursement records and receipts are maintained separately and are not stored
-in GitHub.
+---
+
+This wiki exists to keep governance **explicit, minimal, and durable**.
+
+Stay weird.
