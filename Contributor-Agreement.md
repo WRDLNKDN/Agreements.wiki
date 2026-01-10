@@ -1,7 +1,7 @@
 # WRDLNKDN Contributor Agreement
 
-Version: 1.1  
-Last updated: 2026-01-04  
+Version: 1.2  
+Last updated: 2026-01-10  
 
 ---
 
@@ -21,12 +21,24 @@ In the event of any conflict, this page controls.
 ## Parties
 
 This Contributor Agreement (“Agreement”) governs voluntary contributions made to
-**WRDLNKDN**, a community operated by **Drake Svc LLC**, doing business as
+**WRDLNKDN**, a community project operated by **Drake Svc LLC**, doing business as
 **WRDLNKDN** (“Operator”).
 
-WRDLNKDN is not a separate legal entity and is operated by Drake Svc LLC.
+WRDLNKDN is not a separate legal entity.
 
 This Agreement applies to any individual acting as a **Contributor**.
+
+---
+
+## Nature of the Project
+
+WRDLNKDN is an independent, community-driven project.
+
+The project is not affiliated with, endorsed by, sponsored by, or connected to
+any third-party platforms, organizations, or services.
+
+Contributors agree to represent WRDLNKDN using only its official project name and
+in accordance with published naming and trademark guidance.
 
 ---
 
@@ -71,7 +83,8 @@ Contributors do not receive:
 - Voting or governance rights  
 - Authority to make decisions on behalf of WRDLNKDN or the Operator  
 
-All final authority rests with the Operator.
+All final authority rests with the Operator unless explicitly delegated in
+writing.
 
 ---
 
@@ -98,7 +111,7 @@ Reimbursement:
 
 - Is **not guaranteed**  
 - Is **not compensation**  
-- Requires documentation and prior approval  
+- Requires prior approval and documentation  
 
 Eligibility, process, and recordkeeping are governed by the
 **WRDLNKDN Expense Reimbursement Policy**, which is incorporated by reference.
@@ -116,7 +129,7 @@ Unless otherwise agreed in writing:
 
 - Contributors grant WRDLNKDN and Drake Svc LLC a non-exclusive, royalty-free,
   worldwide license to use, modify, display, distribute, and maintain their
-  contributions in furtherance of the project.
+  contributions solely in furtherance of the project.
 
 This Agreement does **not** require assignment of intellectual property to the
 Operator.
@@ -132,16 +145,27 @@ and not disclose it without authorization.
 
 ---
 
-## Limitation of Authority
+## Limitation of Authority and Representation
 
 Contributors have no authority to:
 
 - Bind Drake Svc LLC  
 - Enter contracts  
 - Incur expenses  
-- Make commitments on behalf of WRDLNKDN  
+- Make commitments  
+- Represent WRDLNKDN as an official spokesperson  
 
 Unless explicitly authorized in writing by the Operator.
+
+---
+
+## Records and Attribution
+
+Contributor intake records, participation history, and agreement acceptance
+records are maintained by the Operator as the system of record.
+
+Such records are not stored in GitHub repositories and are not publicly
+accessible.
 
 ---
 
@@ -171,7 +195,7 @@ Contributor or to incur reimbursable expenses), follow these steps:
 3. Include the following statement:
 
    “I have read, understand, and agree to the WRDLNKDN Contributor Agreement,
-   Version 1.1, as published in the WRDLNKDN Agreements repository.”
+   Version 1.2, as published in the WRDLNKDN Agreements repository.”
 
 4. Include your full name and the email address you use to participate in
    WRDLNKDN activities.
