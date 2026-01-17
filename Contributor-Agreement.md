@@ -195,12 +195,14 @@ LLC** is organized.
 If acceptance of this Agreement is required (for example, to take on ongoing
 responsibilities or incur reimbursable expenses):
 
+No separate signature form or template is used. The email confirmation described
+below is the official acceptance mechanism.
+
 1. Copy the **entire text** of this Agreement.
 2. Paste it into an email.
 3. Include the following statement:
 
-   “I have read, understand, and agree to the WRDLNKDN Contributor Agreement,
-   Version 1.2, as published in the WRDLNKDN Agreements repository.”
+   “I agree to the WRDLNKDN Contributor Agreement, Version 1.2.”
 
 4. Include your full name and the email address you use to participate in
    WRDLNKDN activities.
