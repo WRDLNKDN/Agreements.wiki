@@ -1,7 +1,7 @@
 # WRDLNKDN Contributor Agreement
 
 Version: 1.2  
-Last updated: 2026-01-10  
+Last updated: 2026-01-17 18:45 UTC  
 
 ---
 
@@ -9,20 +9,20 @@ Last updated: 2026-01-10
 
 This page is the authoritative version of the **WRDLNKDN Contributor Agreement**.
 
-This agreement is published as a wiki page in the WRDLNKDN Agreements repository.
-No separate document, template, or downloadable file is required.
+This Agreement is published as a wiki page in the WRDLNKDN Agreements repository.
+No separate document, template, or downloadable file applies.
 
-Acceptance of this agreement is recorded by email as described below.
+Acceptance of this Agreement is recorded by email as described below.
 
-In the event of any conflict, this page controls.
+If there is any conflict, **this page controls**.
 
 ---
 
 ## Parties
 
 This Contributor Agreement (“Agreement”) governs voluntary contributions made to
-**WRDLNKDN**, a community project operated by **Drake Svc LLC**, doing business as
-**WRDLNKDN** (“Operator”).
+**WRDLNKDN**, a community-driven project operated by **Drake Svc LLC**, doing
+business as **WRDLNKDN** (“Operator”).
 
 WRDLNKDN is not a separate legal entity.
 
@@ -37,24 +37,23 @@ WRDLNKDN is an independent, community-driven project.
 The project is not affiliated with, endorsed by, sponsored by, or connected to
 any third-party platforms, organizations, or services.
 
-Contributors agree to represent WRDLNKDN using only its official project name and
-in accordance with published naming and trademark guidance.
+Contributors agree to represent WRDLNKDN only by its official project name and in
+accordance with published naming and trademark guidance.
 
 ---
 
-## Role of Contributor
+## Role of the Contributor
 
-A Contributor voluntarily assists with WRDLNKDN activities, which may include but
-are not limited to:
+A Contributor voluntarily assists with WRDLNKDN activities, which may include:
 
 - Community moderation or facilitation  
 - Content creation or curation  
-- Research or synthesis  
+- Research, synthesis, or analysis  
 - Event or initiative support  
 - Technical or operational assistance  
 
-The nature, scope, and duration of contributions are flexible and may change over
-time.
+The scope, duration, and nature of contributions are flexible and may change
+over time.
 
 There are no required hours, deliverables, or long-term commitments.
 
@@ -92,14 +91,14 @@ writing.
 
 Contributions are voluntary.
 
-Contributors do not receive:
+Contributors are not entitled to:
 
 - Wages or salaries  
 - Stipends  
 - Profit sharing  
 - Payment for time, labor, or services  
 
-Reimbursement of approved expenses does not constitute compensation.
+Approved expense reimbursement does not constitute compensation.
 
 ---
 
@@ -109,12 +108,20 @@ Some Contributors may incur expenses on behalf of WRDLNKDN.
 
 Reimbursement:
 
-- Is **not guaranteed**  
-- Is **not compensation**  
-- Requires prior approval and documentation  
+- Is **not guaranteed**
+- Does **not** constitute compensation
+- Requires prior approval and documentation
 
-Eligibility, process, and recordkeeping are governed by the
-**WRDLNKDN Expense Reimbursement Policy**, which is incorporated by reference.
+Eligibility, approval, documentation, and reimbursement conditions are governed
+by the **WRDLNKDN Expense Reimbursement Policy**, which is incorporated by
+reference:
+
+https://github.com/WRDLNKDN/Agreements/wiki/Reimbursement-Policy
+
+Procedural instructions for submitting reimbursement requests are documented
+separately:
+
+https://github.com/WRDLNKDN/WebDev/wiki/Reimbursement-Request
 
 ---
 
@@ -123,10 +130,8 @@ Eligibility, process, and recordkeeping are governed by the
 Unless otherwise agreed in writing:
 
 - Contributors retain ownership of their pre-existing intellectual property.
-
-- Contributors retain ownership of the original work they create as part of
-  their contributions.
-
+- Contributors retain ownership of original work created through their
+  contributions.
 - Contributors grant WRDLNKDN and Drake Svc LLC a non-exclusive, royalty-free,
   worldwide license to use, modify, display, distribute, and maintain their
   contributions solely in furtherance of the project.
@@ -140,8 +145,8 @@ Operator.
 
 Contributors may have access to non-public information related to WRDLNKDN.
 
-Contributors agree to maintain the confidentiality of such non-public information
-and not disclose it without authorization.
+Contributors agree to maintain the confidentiality of such information and not
+disclose it without authorization.
 
 ---
 
@@ -153,7 +158,7 @@ Contributors have no authority to:
 - Enter contracts  
 - Incur expenses  
 - Make commitments  
-- Represent WRDLNKDN as an official spokesperson  
+- Act as an official spokesperson  
 
 Unless explicitly authorized in writing by the Operator.
 
@@ -161,8 +166,8 @@ Unless explicitly authorized in writing by the Operator.
 
 ## Records and Attribution
 
-Contributor intake records, participation history, and agreement acceptance
-records are maintained by the Operator as the system of record.
+Contributor intake records, participation history, and acceptance records are
+maintained by the Operator as the system of record.
 
 Such records are not stored in GitHub repositories and are not publicly
 accessible.
@@ -171,7 +176,7 @@ accessible.
 
 ## Termination
 
-Contribution is voluntary and may be ended at any time by either party.
+Participation is voluntary and may be ended at any time by either party.
 
 Upon termination, Contributors must stop representing themselves as affiliated
 with WRDLNKDN.
@@ -187,10 +192,10 @@ LLC** is organized.
 
 ## How to Accept This Agreement
 
-If you are required to accept this Agreement (for example, to become an ongoing
-Contributor or to incur reimbursable expenses), follow these steps:
+If acceptance of this Agreement is required (for example, to take on ongoing
+responsibilities or incur reimbursable expenses):
 
-1. Copy the **entire text** of this Contributor Agreement.
+1. Copy the **entire text** of this Agreement.
 2. Paste it into an email.
 3. Include the following statement:
 
@@ -203,8 +208,8 @@ Contributor or to incur reimbursable expenses), follow these steps:
 
    **wrdlnkdn@gmail.com**
 
-Receipt will be acknowledged by the Operator. Eligibility for reimbursable
-activity or ongoing responsibilities begins only after confirmation.
+Acceptance will be acknowledged by the Operator. Eligibility for reimbursable
+activity or delegated responsibility begins only after confirmation.
 
 ---
 
