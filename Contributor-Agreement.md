@@ -200,13 +200,17 @@ below is the official acceptance mechanism.
 
 1. Copy the **entire text** of this Agreement.
 2. Paste it into an email.
-3. Include the following statement:
+3. Use the following subject line:
+
+   **Subject:** `WRDLNKDN Contributor Agreement Acceptance – Version 1.2`
+
+4. Include the following statement in the email body:
 
    “I agree to the WRDLNKDN Contributor Agreement, Version 1.2.”
 
-4. Include your full name and the email address you use to participate in
+5. Include your full name and the email address you use to participate in
    WRDLNKDN activities.
-5. Send the email to:
+6. Send the email to:
 
    **wrdlnkdn@gmail.com**
 
@@ -222,3 +226,4 @@ to WRDLNKDN as of the version date listed above.
 
 Acceptance records are maintained privately by the Operator and are not stored
 in GitHub.
+
