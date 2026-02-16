@@ -61,4 +61,4 @@ This index page should be updated only when:
 Questions regarding WRDLNKDN legal notices or agreements may be directed to:
 
 Drake Svc LLC, DBA WRDLNKDN  
-Email: wrdlnkdn@gmail.com
+Email: info@wrdlnkdn.com
