@@ -1,184 +1,203 @@
-# Contributor Onboarding (Participation and Access)
-
-## Start Here: Project Resources Index
-
-WRDLNKDN maintains a single, canonical index of project locations, repositories, documentation, and systems of record.
-
-If you are looking for where something lives or what applies to you, start here:
-
-Resources (canonical index):  
-https://github.com/WRDLNKDN/WebDev/wiki/Resources
-
-This page links to all official wiki content, repositories, governance materials, legal references, and participation guidance across the project.
+# WRDLNKDN Contributor Agreement  
+Version: 1.3  
+Last Updated: 2026-02-16 08:44:54 UTC  
 
 ---
 
-This page explains **how people participate in WRDLNKDN** and **what is required at each level of contribution**.
+## Source of Truth
 
-WRDLNKDN supports technical, creative, operational, and governance participation.  
-Not every participant requires the same access, authority, or obligations.
+This page is the authoritative version of the WRDLNKDN Contributor Agreement.
 
-This page exists so anyone, from a one-time helper to a Steering Committee member, knows exactly what to do.
+This Agreement is published as a wiki page in the WRDLNKDN Agreements repository.  
+No separate document, template, or downloadable file applies.
 
-The authoritative source for all WRDLNKDN legal agreements and policies is the Legal index:  
-https://github.com/WRDLNKDN/Agreements/wiki/Legal
+Acceptance of this Agreement is recorded by email as described below.
 
----
-
-## TL;DR
-
-- **Registering as a stakeholder is required to participate in any capacity**
-- **Most participation does not require agreements**
-- **Contributor Agreements are required only for official GitHub seats**
-- **Stakeholder registration and the system of record live together**
-- **Repository-specific rules live in repository documentation**
+If there is any conflict, this page controls.
 
 ---
 
-## Stakeholder Registration and System of Record (Required)
+## Parties
 
-Participation in WRDLNKDN requires registration as a stakeholder.
+This Contributor Agreement (“Agreement”) governs voluntary contributions made to WRDLNKDN, a community-driven project operated by Drake Svc LLC, doing business as WRDLNKDN (“Operator”).
 
-This applies to **all roles**, including:
+WRDLNKDN is not a separate legal entity.
 
-- Code contributors  
-- Designers and content creators  
-- Moderators and community helpers  
-- Operational and administrative contributors  
-- Committee members and advisors  
-
-Stakeholder registration establishes **visibility, coordination, and traceability** across the project.
-
-### Stakeholder Intake Form
-
-All contributors must complete the Stakeholder Intake Form:
-
-https://docs.google.com/forms/d/e/1FAIpQLSezRIhc7pvsQqEY0KnSIUI-PYXxLil4c7MPwPTalcKX9P-MQg/viewform?usp=sharing
-
-Submitting the form:
-
-- Does not grant GitHub access  
-- Does not grant authority or representation rights  
-- Does not require accepting agreements  
+This Agreement applies to any individual acting as a Contributor.
 
 ---
 
-### Stakeholders and Contributors Register (System of Record)
+## Nature of the Project
 
-All registered stakeholders and contributors are tracked in a single, project-wide system of record:
+WRDLNKDN is an independent, community-driven project.
 
-https://docs.google.com/spreadsheets/d/1cZCn5OZLiO7s1oRL5d9zkjlYf6bLdQs4WaudxdI78ZE/edit?usp=drive_link
+The project is not affiliated with, endorsed by, sponsored by, or connected to any third-party platforms, organizations, or services.
 
-This register:
-
-- Covers all roles 
-- Is project wide, not repo specific  
-- Supports governance, coordination, and transparency  
-- Does not imply authority, GitHub access, or agreement acceptance  
+Contributors agree to represent WRDLNKDN only by its official project name and in accordance with published naming and trademark guidance.
 
 ---
 
-## How You Participate
+## Role of the Contributor
 
-### Code and Repository Participation
+A Contributor voluntarily assists with WRDLNKDN activities, which may include:
 
-WRDLNKDN work is organized across multiple repositories.
+- Community moderation or facilitation  
+- Content creation or curation  
+- Research, synthesis, or analysis  
+- Event or initiative support  
+- Technical or operational assistance  
 
-Each repository documents its own scope, expectations, and technical details.  
-Repository documentation is the authoritative source for repository-specific behavior.
+The scope, duration, and nature of contributions are flexible and may change over time.
 
-At a minimum, repositories include:
-
-- README.md  
-  Purpose, architecture or tech stack, setup instructions, and how the repository fits into the broader project
-
-- CONTRIBUTING.md or CONTRIBUTORS.md (when present)  
-  Repository-specific workflows, norms, maintainers, or review expectations
-
-To contribute code:
-
-1. Browse the WRDLNKDN GitHub organization  
-   https://github.com/WRDLNKDN
-
-2. Open the repository you are interested in
-
-3. Read the README.md and any CONTRIBUTING.md or CONTRIBUTORS.md files
-
-4. Open an issue or submit a pull request
-
-You do **not** need an official GitHub seat to submit pull requests.
+There are no required hours, deliverables, or long-term commitments.
 
 ---
 
-### Non-Code Participation
+## What a Contributor Is Not
 
-Not all participation happens in GitHub repositories.
+Contributors are not:
 
-For non-code participation (content, design, moderation, operations, governance, or support):
+- Owners, members, or partners  
+- Employees or contractors  
+- Agents or representatives  
 
-- Register as a stakeholder  
-- Use the Resources index to locate the correct tools or workflows  
-- Follow role-specific guidance provided by maintainers or committees  
-
----
-
-## GitHub Access and Contributor Agreements
-
-GitHub access governs **technical permissions only**.
-
-### Pull Requests and Issues (No Agreement Required)
-
-Anyone may:
-
-- Fork repositories  
-- Submit pull requests  
-- Open issues  
-- Comment on discussions  
-
-Stakeholder registration is required.  
-**No Contributor Agreement is required.**
+Nothing in this Agreement creates an employment, contractor, partnership, joint venture, or agency relationship.
 
 ---
 
-### Official GitHub Seats (Agreement Required)
+## Ownership and Authority
 
-An official GitHub seat is required only for **direct write or administrative access**.
+WRDLNKDN is operated by Drake Svc LLC.
 
-Official GitHub seats:
+Contributors do not receive:
 
-- Are limited and intentional  
-- Are granted by request and approval  
-- May be scoped, temporary, or revoked  
-- Do not grant governance authority  
+- Ownership or equity interest  
+- Voting or governance rights  
+- Authority to make decisions on behalf of WRDLNKDN or the Operator  
 
-Holding an official GitHub seat requires:
-
-- Stakeholder registration  
-- Approval for the seat  
-- Acceptance of the Contributor Agreement  
-
-Contributor Agreement (authoritative):  
-https://github.com/WRDLNKDN/Agreements/wiki/Contributor-Agreement
-
-The Contributor Agreement applies **only** when an official GitHub seat is granted.
-
-You will copy the text of the agreement page, paste it into an email and send to wrdlnkdn@gmail.com
+All final authority rests with the Operator unless explicitly delegated in writing.
 
 ---
 
-## Core Principles
+## No Compensation
 
-- Participation starts with visibility  
-- Registration comes before access  
-- Agreements are used only when required  
-- Access is intentional and scoped  
-- Repository documentation governs repository behavior  
-- Resources is the navigation hub for the project  
+Contributions are voluntary.
+
+Contributors are not entitled to:
+
+- Wages or salaries  
+- Stipends  
+- Profit sharing  
+- Payment for time, labor, or services  
+
+Approved expense reimbursement does not constitute compensation.
 
 ---
 
-## If You’re Unsure Where You Fit
+## Expense Reimbursement
 
-Register as a stakeholder and start with the Resources index.
+Some Contributors may incur expenses on behalf of WRDLNKDN.
 
-If elevated access or agreements are required later, a maintainer or Steering Committee member will guide you through it.
+Reimbursement:
+
+- Is not guaranteed  
+- Does not constitute compensation  
+- Requires prior approval and documentation  
+
+Eligibility, approval, documentation, and reimbursement conditions are governed by the WRDLNKDN Expense Reimbursement Policy, incorporated by reference:
+
+https://github.com/WRDLNKDN/Agreements/wiki/Reimbursement-Policy
+
+Procedural instructions for submitting reimbursement requests:
+
+https://github.com/WRDLNKDN/WebDev/wiki/Reimbursement-Request
+
+---
+
+## Intellectual Property
+
+Unless otherwise agreed in writing:
+
+- Contributors retain ownership of their pre-existing intellectual property.  
+- Contributors retain ownership of original work created through their contributions.  
+
+Contributors grant WRDLNKDN and Drake Svc LLC a non-exclusive, royalty-free, worldwide license to use, modify, display, distribute, and maintain their contributions solely in furtherance of the project.
+
+This Agreement does not require assignment of intellectual property to the Operator.
+
+---
+
+## Confidentiality
+
+Contributors may have access to non-public information related to WRDLNKDN.
+
+Contributors agree to maintain the confidentiality of such information and not disclose it without authorization.
+
+---
+
+## Limitation of Authority and Representation
+
+Contributors have no authority to:
+
+- Bind Drake Svc LLC  
+- Enter contracts  
+- Incur expenses  
+- Make commitments  
+- Act as an official spokesperson  
+
+Unless explicitly authorized in writing by the Operator.
+
+---
+
+## Records and Attribution
+
+Contributor intake records, participation history, and acceptance records are maintained by the Operator as the system of record.
+
+Such records are not stored in GitHub repositories and are not publicly accessible.
+
+---
+
+## Termination
+
+Participation is voluntary and may be ended at any time by either party.
+
+Upon termination, Contributors must stop representing themselves as affiliated with WRDLNKDN.
+
+---
+
+## Governing Law
+
+This Agreement is governed by the laws of the jurisdiction in which Drake Svc LLC is organized.
+
+---
+
+## How to Accept This Agreement
+
+If acceptance of this Agreement is required (for example, to take on ongoing responsibilities or incur reimbursable expenses):
+
+No separate signature form or template is used. The email confirmation described below is the official acceptance mechanism.
+
+1. Copy the entire text of this Agreement.  
+2. Paste it into an email.  
+3. Use the following subject line:
+
+Subject: WRDLNKDN Contributor Agreement Acceptance – Version 1.3  
+
+4. Include the following statement in the email body:
+
+“I agree to the WRDLNKDN Contributor Agreement, Version 1.3.”
+
+5. Include your full name and the email address you use to participate in WRDLNKDN activities.  
+6. Send the email to:
+
+info@wrdlnkdn.com
+
+Acceptance will be acknowledged by the Operator. Eligibility for reimbursable activity or delegated responsibility begins only after confirmation.
+
+---
+
+## Entire Agreement
+
+This document reflects the complete agreement governing voluntary contribution to WRDLNKDN as of the version date listed above.
+
+Acceptance records are maintained privately by the Operator and are not stored in GitHub.
