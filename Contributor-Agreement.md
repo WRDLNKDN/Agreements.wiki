@@ -71,7 +71,7 @@ https://docs.google.com/spreadsheets/d/1cZCn5OZLiO7s1oRL5d9zkjlYf6bLdQs4WaudxdI7
 
 This register:
 
-- Covers all roles and repositories  
+- Covers all roles 
 - Is project wide, not repo specific  
 - Supports governance, coordination, and transparency  
 - Does not imply authority, GitHub access, or agreement acceptance  
@@ -161,6 +161,8 @@ Contributor Agreement (authoritative):
 https://github.com/WRDLNKDN/Agreements/wiki/Contributor-Agreement
 
 The Contributor Agreement applies **only** when an official GitHub seat is granted.
+
+You will copy the text of the agreement page, paste it into an email and send to wrdlnkdn@gmail.com
 
 ---
 
