@@ -92,7 +92,7 @@ https://github.com/WRDLNKDN/WebDev/wiki
 If you have questions about agreements, eligibility, or applicability:
 
 - Ask in the WRDLNKDN Discord
-- Or email: **wrdlnkdn@gmail.com**
+- Or email: **info@wrdlnkdn.com**
 
 ---
 
